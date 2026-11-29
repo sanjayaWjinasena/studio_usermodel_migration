@@ -66,7 +66,7 @@ class XSalesReportModel(models.Model):
     created_from_project_update = fields.Many2one("project.update")
     customer = fields.Many2many(
         "res.partner",
-        "x_sales_report_model_x_studio_customer_rel",
+        "sales_report_model_customer_rel",
         "host_id",
         "target_id",
     )
@@ -74,7 +74,7 @@ class XSalesReportModel(models.Model):
     report_type = fields.Many2one("sales_report_type")
     sales_centre = fields.Many2many(
         "crm.team",
-        "x_sales_report_model_x_studio_sales_centre_rel",
+        "sales_report_model_sales_centre_rel",
         "host_id",
         "target_id",
     )

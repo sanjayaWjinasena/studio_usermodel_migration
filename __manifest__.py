@@ -2,7 +2,7 @@
     # upgrade-testing branch: data files below are commented out - this branch installs
     # functions only, no data is seeded.
     "name": "Jinasena : Masterdata : User",
-    "version": "17.0.1.0.66",
+    "version": "17.0.1.0.68",
     "post_init_hook": "post_init_hook",
     "summary": (
         "Ports res.users Studio customisations + customer/vendor group "
@@ -39,7 +39,6 @@
         "security/studio_usermodel_migration_security.xml",
         "security/removed_handmade_access_rights.xml",
         "security/ir.model.access.csv",
-        "data/ir_model_data.xml",
         "data/customer_group_data.xml",
         "data/vendor_group_data.xml",
         "data/defaults_f2.xml",
