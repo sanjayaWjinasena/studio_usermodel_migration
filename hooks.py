@@ -147,7 +147,7 @@ def post_init_hook(env):
 
 
 def _ensure_res_users_47_columns(env):
-    """Fresh-install path: ensure the 47 x_studio_ columns exist on res_users.
+    """Fresh-install path: ensure the 47 Studio columns exist on res_users.
     Mirrors migrations/17.0.1.0.43/pre-migrate.py — safe to re-run."""
     cr = env.cr
     cols = [

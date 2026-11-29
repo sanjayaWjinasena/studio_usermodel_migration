@@ -1,6 +1,6 @@
 """res.users Studio field port.
 
-Ports the 4 Studio-manual x_studio_* fields on res.users that
+Ports the 4 Studio manual fields on res.users that
 Fix-repair's helpdesk_ticket views + the res.users form arch (id 2392
 on Clear-DB, owned by Fix-repair) reference. Declared here rather
 than in Fix-repair because they're user-master metadata (company,
@@ -146,7 +146,7 @@ class ResUsers(models.Model):
         self._super_user_validate()
         return result
 
-    # v0.0.46: 47 res.users x_studio_ fields.
+    # v0.0.46: 47 res.users Studio fields.
     # SQL columns provisioned by migrations/17.0.1.0.45/pre-migrate.py
     # (or v0.46 as belt-and-braces). Plain fields, no related=.
     # CDB has broken related=partner_id.X paths for these; source fields
