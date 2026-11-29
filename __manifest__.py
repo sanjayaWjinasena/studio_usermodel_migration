@@ -1,7 +1,8 @@
 # -*- coding: utf-8 -*-
 {
+    # upgrade-testing branch: data files below are commented out - this branch installs functions only, no data is seeded.
     'name': 'Jinasena : Masterdata : User',
-    'version': '17.0.1.0.14',
+    'version': '17.0.1.0.64',
     'post_init_hook': 'post_init_hook',
     'summary': (
         'Ports res.users Studio customisations + customer/vendor group '
@@ -33,11 +34,34 @@
     # during related-field setup) and blocked all further upgrades
     # on the env. Reverted here so the env can move again while we
     # diagnose offline.
-    'depends': ['base', 'hr_recruitment', 'account'],
+    'depends': ['base', 'hr_recruitment', 'account', 'bank-data'],
     'data': [
-        'security/ir.model.access.csv',
+        'data/system_studio_fields.xml',
+        'data/defaults_final.xml',
+        'data/rules_f7.xml',
+        'data/server_actions_f5.xml',
+        'data/defaults_f2.xml',
         'views/res_users_views.xml',
+        'security/ir.model.access.csv',
+        'security/removed_handmade_access_rights.xml',
         'views/res_users_studio_ported.xml',
+        'data/record_rules.xml',
+        'data/server_actions_backlog.xml',
+        'data/automations_backlog.xml',
+        'data/window_actions_backlog.xml',
+        'data/mail_templates_from_routing.xml',
+        'data/server_actions_gap.xml',
+        'data/ir_defaults_gap.xml',  # upgrade-testing: form defaults shipped; record-specific ones commented inside
+        'data/ir_defaults_unblocked.xml',  # upgrade-testing: form defaults shipped; record-specific ones commented inside
+        'data/security_groups.xml',
+        'data/janitha_notify_automation.xml',
+        'views/x_customer_group_e_views.xml',
+        'views/x_vendor_group_e_views.xml',
+        'views/views_final.xml',
+        'views/res_groups_studio_tree.xml',
+        'data/menus_f6.xml',
+        'data/menus_all_models.xml',
+        'data/menus_from_routing.xml',
     ],
     'installable': True,
     'auto_install': False,
