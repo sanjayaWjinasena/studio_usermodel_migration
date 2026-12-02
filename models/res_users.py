@@ -39,6 +39,16 @@ class ResUsers(models.Model):
         "res.company",
         string="Current Company",
     )
+    # Kept only so the upgrade from 17.0.1.0.70 validates: the user-form views of
+    # this module referenced it and are updated one after the other during the
+    # upgrade (a view is checked together with the not yet updated other one). Not
+    # used any more: Source / Virtual Location are company dependent. Remove later.
+    location_company_is_pvt_ltd = fields.Boolean(
+        compute="_compute_location_company_is_pvt_ltd",
+    )
+
+    def _compute_location_company_is_pvt_ltd(self):
+        self.location_company_is_pvt_ltd = False
     recr_stages = fields.Many2many(
         "hr.recruitment.stage",
         relation="res_users_studio_recr_stages_rel",
