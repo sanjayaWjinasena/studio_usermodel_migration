@@ -54,8 +54,7 @@
         <xpath expr="//field[@name='active']" position="attributes">
           <attribute name="invisible"/></xpath>
         <xpath expr="//field[@name='tz']" position="after">
-          <field name="virtual_location" string="Virtual Location" options="{&quot;no_create&quot;:true}"/>
-          <field name="source_location" string="Source Location" options="{&quot;no_create&quot;:true}"/>
+          <!-- Virtual / Source Location: shown once, by res_users_form_studio_ported -->
           <field name="accounting_company_id" string="Current Company" invisible="1"/>
         </xpath>
         <xpath expr="//form[1]/sheet[1]/notebook[1]" position="inside">
