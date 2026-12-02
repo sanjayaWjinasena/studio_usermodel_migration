@@ -39,6 +39,23 @@ class ResUsers(models.Model):
         "res.company",
         string="Current Company",
     )
+    # Repair locations: Jinasena (Pvt) Ltd. uses source_location / virtual_location,
+    # every other company the _1 pair (Fix-repair, Clear-DB server action 1997). The
+    # user form shows the pair of the company selected in the company switcher, so
+    # the values shown are the ones the repair flow uses for that company.
+    location_company_is_pvt_ltd = fields.Boolean(
+        string="Selected Company Is Jinasena (Pvt) Ltd.",
+        compute="_compute_location_company_is_pvt_ltd",
+    )
+
+    @api.depends_context("company")
+    def _compute_location_company_is_pvt_ltd(self):
+        pvt_ltd = self.env.ref(
+            "seed_master_data_and_settings.company_jinasena_pvt_ltd",
+            raise_if_not_found=False,
+        ) or self.env["res.company"].sudo().browse(1).exists()
+        for user in self:
+            user.location_company_is_pvt_ltd = self.env.company == pvt_ltd
     recr_stages = fields.Many2many(
         "hr.recruitment.stage",
         relation="res_users_studio_recr_stages_rel",
