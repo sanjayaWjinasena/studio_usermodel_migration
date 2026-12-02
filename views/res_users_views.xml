@@ -8,11 +8,9 @@
         <field name="arch" type="xml">
 
             <xpath expr="//field[@name='tz']" position="after">
-                <field name="virtual_location" string="Virtual Location" options="{'no_create': True}" invisible="not location_company_is_pvt_ltd"/>
-                <field name="virtual_location_1" string="Virtual Location" options="{'create_name_field': 'complete_name'}" invisible="location_company_is_pvt_ltd"/>
-                <field name="source_location" string="Source Location" options="{'no_create': True}" invisible="not location_company_is_pvt_ltd"/>
-                <field name="source_location_1" string="Source Location" options="{'create_name_field': 'complete_name'}" invisible="location_company_is_pvt_ltd"/>
-                <field name="accounting_company_id" string="Current Company" invisible="1"/><field name="location_company_is_pvt_ltd" invisible="1"/>
+                <field name="virtual_location" string="Virtual Location" options="{'no_create': True}"/>
+                <field name="source_location" string="Source Location" options="{'no_create': True}"/>
+                <field name="accounting_company_id" string="Current Company" invisible="1"/>
             </xpath>
 
             <xpath expr="//form[1]/sheet[1]/notebook[1]" position="inside">
@@ -56,11 +54,9 @@
         <xpath expr="//field[@name='active']" position="attributes">
           <attribute name="invisible"/></xpath>
         <xpath expr="//field[@name='tz']" position="after">
-          <field name="virtual_location" string="Virtual Location" options="{&quot;no_create&quot;:true}" invisible="not location_company_is_pvt_ltd"/>
-          <field name="virtual_location_1" options="{'create_name_field': 'complete_name'}" string="Virtual Location" invisible="location_company_is_pvt_ltd"/>
-          <field name="source_location" string="Source Location" options="{&quot;no_create&quot;:true}" invisible="not location_company_is_pvt_ltd"/>
-          <field name="source_location_1" options="{'create_name_field': 'complete_name'}" string="Source Location" invisible="location_company_is_pvt_ltd"/>
-          <field name="accounting_company_id" string="Current Company" invisible="1"/><field name="location_company_is_pvt_ltd" invisible="1"/>
+          <field name="virtual_location" string="Virtual Location" options="{&quot;no_create&quot;:true}"/>
+          <field name="source_location" string="Source Location" options="{&quot;no_create&quot;:true}"/>
+          <field name="accounting_company_id" string="Current Company" invisible="1"/>
         </xpath>
         <xpath expr="//form[1]/sheet[1]/notebook[1]" position="inside">
           <page string="Recruitment" name="studio_page_AZpEI">
