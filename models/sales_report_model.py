@@ -107,7 +107,7 @@ class XSalesReportModel(models.Model):
     related_field_n589a = fields.One2many(
         "account.move.line",
         related="report_type.journal_items_id",
-        string="New Related Field",
+        string="New Related Field (n589a)",
         readonly=True,
     )
     related_field_nfrkz = fields.One2many(
