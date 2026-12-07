@@ -175,24 +175,24 @@ class ResUsers(models.Model):
     # (or v0.46 as belt-and-braces). Plain fields, no related=.
     # CDB has broken related=partner_id.X paths for these; source fields
     # do not exist on res.partner. See feedback-related-field-source-ordering.
-    binary_field_0lxfw = fields.Binary(string="New File")
+    binary_field_0lxfw = fields.Binary(string="New File (0lxfw)")
     binary_field_0lxfw_filename = fields.Char(string="Filename for binary_field_0lxfw")
-    binary_field_6Qgy3 = fields.Binary(string="New File")
+    binary_field_6Qgy3 = fields.Binary(string="New File (6Qgy3)")
     binary_field_6Qgy3_filename = fields.Char(string="Filename for binary_field_6Qgy3")
-    boolean_field_5hcBi = fields.Boolean(string="New Checkbox")
-    boolean_field_IhZPZ = fields.Boolean(string="New Checkbox")
-    boolean_field_iWSSd = fields.Boolean(string="New Checkbox")
-    char_field_169HD = fields.Char(string="New Text")
-    char_field_vHXsn = fields.Char(string="New Text")
-    char_field_zMp65 = fields.Char(string="New Text")
+    boolean_field_5hcBi = fields.Boolean(string="New Checkbox (5hcBi)")
+    boolean_field_IhZPZ = fields.Boolean(string="New Checkbox (IhZPZ)")
+    boolean_field_iWSSd = fields.Boolean(string="New Checkbox (iWSSd)")
+    char_field_169HD = fields.Char(string="New Text (169HD)")
+    char_field_vHXsn = fields.Char(string="New Text (vHXsn)")
+    char_field_zMp65 = fields.Char(string="New Text (zMp65)")
     created_date = fields.Date(string="Created DAte")
     created_date_1 = fields.Date()
     accounting_credit_limit = fields.Float(string="Credit Limit")
     customer_group1 = fields.Many2one("customer_group")
-    date_field_Gq9rN = fields.Date(string="New Date")
-    date_field_TBq7w = fields.Date(string="New Date")
-    float_field_73nGS = fields.Float(string="New Decimal")
-    float_field_zLCsm = fields.Float(string="New Decimal")
+    date_field_Gq9rN = fields.Date(string="New Date (Gq9rN)")
+    date_field_TBq7w = fields.Date(string="New Date (TBq7w)")
+    float_field_73nGS = fields.Float(string="New Decimal (73nGS)")
+    float_field_zLCsm = fields.Float(string="New Decimal (zLCsm)")
     mandatory_bank_gu = fields.Boolean()
     many2many_field_f1lwc = fields.Many2many("res.partner", string="Contact")
     many2one_field_3xHed = fields.Many2one("res.partner", string="Contact")
@@ -201,27 +201,27 @@ class ResUsers(models.Model):
     many2one_field_pbZO1 = fields.Many2one("res.partner", string="Contact")
     many2one_field_qX4FU = fields.Many2one("vendor_group", string="Vendor Group")
     payment_term = fields.Many2one("account.payment.term", string="Payment Term-Delete")
-    related_field_49eDN = fields.Boolean(string="New Related Field")
-    related_field_TZMCl = fields.Char(string="New Related Field")
-    related_field_Uojrf = fields.Char(string="New Related Field")
-    related_field_UwEX1 = fields.Char(string="New Related Field")
-    related_field_YVuN0 = fields.Char(string="New Related Field")
+    related_field_49eDN = fields.Boolean(string="New Related Field (49eDN)")
+    related_field_TZMCl = fields.Char(string="New Related Field (TZMCl)")
+    related_field_Uojrf = fields.Char(string="New Related Field (Uojrf)")
+    related_field_UwEX1 = fields.Char(string="New Related Field (UwEX1)")
+    related_field_YVuN0 = fields.Char(string="New Related Field (YVuN0)")
     related_field_j3X4Q = fields.Many2one(
-        "account.payment.term", string="New Related Field"
+        "account.payment.term", string="New Related Field (j3X4Q)"
     )
     related_field_ngmve = fields.Many2one(
-        "account.payment.term", string="New Related Field"
+        "account.payment.term", string="New Related Field (ngmve)"
     )
-    related_field_pEksg = fields.Selection(selection=[], string="New Related Field")
+    related_field_pEksg = fields.Selection(selection=[], string="New Related Field (pEksg)")
     related_field_tLbBY = fields.Many2one(
-        "account.payment.term", string="New Related Field"
+        "account.payment.term", string="New Related Field (tLbBY)"
     )
-    related_field_xfyUN = fields.Char(string="New Related Field")
+    related_field_xfyUN = fields.Char(string="New Related Field (xfyUN)")
     sdfsdf = fields.Date()
-    selection_field_3FlOG = fields.Selection(selection=[], string="New Selection")
-    selection_field_VAQjO = fields.Selection(selection=[], string="New Selection")
-    selection_field_lm0NR = fields.Selection(selection=[], string="New Selection")
-    selection_field_sDxoe = fields.Selection(selection=[], string="New Selection")
+    selection_field_3FlOG = fields.Selection(selection=[], string="New Selection (3FlOG)")
+    selection_field_VAQjO = fields.Selection(selection=[], string="New Selection (VAQjO)")
+    selection_field_lm0NR = fields.Selection(selection=[], string="New Selection (lm0NR)")
+    selection_field_sDxoe = fields.Selection(selection=[], string="New Selection (sDxoe)")
     terms_of_payment = fields.Many2one(
         "account.payment.term", string="Terms of Payment"
     )
