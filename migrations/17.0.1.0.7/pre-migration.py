@@ -1,4 +1,3 @@
-# -*- coding: utf-8 -*-
 """v0.0.7 pre-migration -- create res.users columns before ORM reads them.
 
 The 4 x_studio_*_location + 2 x_studio_super_user_* fields were newly
@@ -20,21 +19,29 @@ runs. Odoo's normal _auto_init pass later fills in constraint metadata
 if needed.
 """
 
+from odoo.tools import SQL
+
 
 def migrate(cr, version):
     for col in (
-        'x_studio_source_location',
-        'x_studio_source_location_1',
-        'x_studio_virtual_location',
-        'x_studio_virtual_location_1',
+        "x_studio_source_location",
+        "x_studio_source_location_1",
+        "x_studio_virtual_location",
+        "x_studio_virtual_location_1",
     ):
         cr.execute(
-            f'ALTER TABLE res_users ADD COLUMN IF NOT EXISTS {col} integer'
+            SQL(
+                "ALTER TABLE res_users ADD COLUMN IF NOT EXISTS %s integer",
+                SQL.identifier(col),
+            )
         )
     for col in (
-        'x_studio_super_user',
-        'x_studio_super_user_melt_items',
+        "x_studio_super_user",
+        "x_studio_super_user_melt_items",
     ):
         cr.execute(
-            f'ALTER TABLE res_users ADD COLUMN IF NOT EXISTS {col} boolean'
+            SQL(
+                "ALTER TABLE res_users ADD COLUMN IF NOT EXISTS %s boolean",
+                SQL.identifier(col),
+            )
         )
