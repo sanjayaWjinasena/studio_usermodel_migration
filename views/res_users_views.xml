@@ -12,26 +12,8 @@
                 <field name="source_location" string="Source Location" options="{'no_create': True}"/>
                 <field name="accounting_company_id" string="Current Company" invisible="1"/>
             </xpath>
-
-            <xpath expr="//form[1]/sheet[1]/notebook[1]" position="inside">
-                <page string="Recruitment" name="studio_usermodel_recruitment">
-                    <group>
-                        <group>
-                            <field name="recr_stages" widget="many2many_tags" string="Recruitment Stages"/>
-                        </group>
-                        <group/>
-                    </group>
-                </page>
-                <page string="Manufacturing" name="studio_usermodel_manufacturing">
-                    <group>
-                        <group>
-                            <field name="super_user_melt_items" string="Super User (Melt Items)"/>
-                            <field name="super_user" string="Super User (All Items)" invisible="1"/>
-                        </group>
-                        <group/>
-                    </group>
-                </page>
-            </xpath>
+            <!-- Recruitment / Manufacturing / Attendance Mgt. tabs: added once, by
+                 view_res_users_form_inherit below (they were added twice) -->
 
         </field>
     </record>
